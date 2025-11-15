@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoLayout Excel</title>
+  <style>
+    body { font-family: sans-serif; font-size: 12px; margin: 8px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #444; padding: 2px 4px; }
+    tr.selected { background: #3a6ea5; color: #fff; }
+    img.preview { max-width: 60px; max-height: 60px; }
+    input.size-mm { width: 60px; }
+  </style>
+</head>
+<body>
+  <h4>Excel → Принты</h4>
+
+  <div>
+    <input type="file" id="fileInput" accept=".xlsx"/>
+    <button id="btnSendToPs">Отправить в Photoshop</button>
+  </div>
+
+  <div style="margin-top:6px;">
+    <button id="btnRunLayout">Собрать листы (Sborshchik)</button>
+    <button id="btnRefreshFromPs">Обновить размеры из документа</button>
+  </div>
+
+  <div style="margin-top:6px;">
+    <button id="btnSyncFromPs">Подсветить выбранный принт</button>
+  </div>
+
+  <table id="dataTable" style="margin-top:6px;">
+    <thead>
+      <tr>
+        <th>Фото</th>
+        <th>Размер</th>
+        <th>Артикул</th>
+        <th>Высота, мм</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="js/CSInterface.js"></script>
+  <script src="js/xlsx.full.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
